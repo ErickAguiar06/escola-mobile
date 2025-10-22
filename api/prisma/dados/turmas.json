@@ -1,0 +1,26 @@
+[
+    {
+        "nome": "Mecatronica Sala 01",
+        "professorId": 1
+    },
+    {
+        "nome": "Mecatronica Sala 02",
+        "professorId": 1
+    },
+    {
+        "nome": "Desenvolvimento de Sistemas Sala 01",
+        "professorId": 2
+    },
+    {
+        "nome": "Desenvolvimento de Sistemas Sala 02",
+        "professorId": 3
+    },
+    {
+        "nome": "Mecânico de Bombas Sala 01",
+        "professorId": 3
+    },
+    {
+        "nome": "Mecânico de Bombas Sala 02",
+        "professorId": 3
+    }
+]
